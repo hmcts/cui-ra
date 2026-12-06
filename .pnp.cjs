@@ -109,7 +109,7 @@ const RAW_RUNTIME_STATE =
           ["otplib", "npm:13.6.0"],\
           ["pa11y", "npm:10.0.0"],\
           ["playwright", "npm:1.65.1"],\
-          ["prettier", "npm:3.9.10"],\
+          ["prettier", "npm:3.10.2"],\
           ["puppeteer", "npm:25.17.0"],\
           ["redis", "npm:6.3.1"],\
           ["reflect-metadata", "npm:0.2.2"],\
@@ -10788,7 +10788,7 @@ const RAW_RUNTIME_STATE =
           ["otplib", "npm:13.6.0"],\
           ["pa11y", "npm:10.0.0"],\
           ["playwright", "npm:1.65.1"],\
-          ["prettier", "npm:3.9.10"],\
+          ["prettier", "npm:3.10.2"],\
           ["puppeteer", "npm:25.17.0"],\
           ["redis", "npm:6.3.1"],\
           ["reflect-metadata", "npm:0.2.2"],\
@@ -17540,10 +17540,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["prettier", [\
-      ["npm:3.9.10", {\
-        "packageLocation": "./.yarn/unplugged/prettier-npm-3.9.10-551fb7fe51/node_modules/prettier/",\
+      ["npm:3.10.2", {\
+        "packageLocation": "./.yarn/unplugged/prettier-npm-3.10.2-68d4e49a1f/node_modules/prettier/",\
         "packageDependencies": [\
-          ["prettier", "npm:3.9.10"]\
+          ["prettier", "npm:3.10.2"]\
         ],\
         "linkType": "HARD"\
       }]\
