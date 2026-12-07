@@ -5786,39 +5786,39 @@ __metadata:
   linkType: hard
 
 "allure-codeceptjs@npm:^3.13.0":
-  version: 3.15.0
-  resolution: "allure-codeceptjs@npm:3.15.0"
+  version: 3.16.0
+  resolution: "allure-codeceptjs@npm:3.16.0"
   dependencies:
-    allure-js-commons: "npm:3.15.0"
-    allure-mocha: "npm:3.15.0"
+    allure-js-commons: "npm:3.16.0"
+    allure-mocha: "npm:3.16.0"
   peerDependencies:
     codeceptjs: ">=2.3.6"
-  checksum: 10c0/60a1c500408228117b46b190f012bf73dad740977f5bed2a5b82362d487771afc41137ad8d6e4f620cde21d4aecb6e3706751c20fb8f553d3a748bb2cae9fb7e
+  checksum: 10c0/5a117f6ba37317fc40b8fe15fbef6e648716a8230ef822d3d2ae18bcf86f314bb9ed8d152461b945f3d98e078d334547319d93f537ac66f5c15d606971f26f09
   languageName: node
   linkType: hard
 
-"allure-js-commons@npm:3.15.0":
-  version: 3.15.0
-  resolution: "allure-js-commons@npm:3.15.0"
+"allure-js-commons@npm:3.16.0":
+  version: 3.16.0
+  resolution: "allure-js-commons@npm:3.16.0"
   dependencies:
     md5: "npm:^2.3.0"
   peerDependencies:
-    allure-playwright: 3.15.0
+    allure-playwright: 3.16.0
   peerDependenciesMeta:
     allure-playwright:
       optional: true
-  checksum: 10c0/4828c82cdce2c0451dead679cca4f6917886eacdafc1ebe53128c3777ed881dc8dc1e599583c288e038d06777971d0e281732636ec7f0ea17b1ddeafab59f291
+  checksum: 10c0/489467eef6dd9d0fb9455095f7a54582081bc8fdb9558594e11f61261cc6639be69f2a6f5ff30033bb34136e50adac672b53dd4f3d49b24074de30d2c98fc76b
   languageName: node
   linkType: hard
 
-"allure-mocha@npm:3.15.0":
-  version: 3.15.0
-  resolution: "allure-mocha@npm:3.15.0"
+"allure-mocha@npm:3.16.0":
+  version: 3.16.0
+  resolution: "allure-mocha@npm:3.16.0"
   dependencies:
-    allure-js-commons: "npm:3.15.0"
+    allure-js-commons: "npm:3.16.0"
   peerDependencies:
     mocha: ">=6.2.0"
-  checksum: 10c0/8db94a8e77f59f22780258d5a9bb5cd7eb62b4d4876b6f840fdf50f281d44c131a724223dbd937c489f6680d66029e97309a3f925190fcff3e53de9352df6fd9
+  checksum: 10c0/7a030f989fdaf4b615a853e1871e0187c5d4e1416b6fae9d3f1147951ded4b010487a7376328d3c7658e327f4426d5c79ac43516528b25afe580d4dd664a6d2b
   languageName: node
   linkType: hard
 
