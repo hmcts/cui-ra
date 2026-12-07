@@ -61,7 +61,7 @@ const RAW_RUNTIME_STATE =
           ["ajv-errors", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.0.0"],\
           ["ajv-formats", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.0.1"],\
           ["allure", "npm:3.33.0"],\
-          ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.15.0"],\
+          ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.16.0"],\
           ["applicationinsights", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:2.9.8"],\
           ["autobind-decorator", "npm:2.4.0"],\
           ["awilix", "npm:13.0.7"],\
@@ -8448,20 +8448,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["allure-codeceptjs", [\
-      ["npm:3.15.0", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/allure-codeceptjs-npm-3.15.0-e2b47ce5d3-10c0.zip/node_modules/allure-codeceptjs/",\
+      ["npm:3.16.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/allure-codeceptjs-npm-3.16.0-49b10b1b26-10c0.zip/node_modules/allure-codeceptjs/",\
         "packageDependencies": [\
-          ["allure-codeceptjs", "npm:3.15.0"]\
+          ["allure-codeceptjs", "npm:3.16.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.15.0", {\
-        "packageLocation": "./.yarn/__virtual__/allure-codeceptjs-virtual-d243005c1d/7/runner/cache/others/berry/cache/allure-codeceptjs-npm-3.15.0-e2b47ce5d3-10c0.zip/node_modules/allure-codeceptjs/",\
+      ["virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.16.0", {\
+        "packageLocation": "./.yarn/__virtual__/allure-codeceptjs-virtual-5d3d175add/7/runner/cache/others/berry/cache/allure-codeceptjs-npm-3.16.0-49b10b1b26-10c0.zip/node_modules/allure-codeceptjs/",\
         "packageDependencies": [\
           ["@types/codeceptjs", null],\
-          ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.15.0"],\
-          ["allure-js-commons", "virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0"],\
-          ["allure-mocha", "virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0"],\
+          ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.16.0"],\
+          ["allure-js-commons", "virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0"],\
+          ["allure-mocha", "virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0"],\
           ["codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:4.2.9"]\
         ],\
         "packagePeers": [\
@@ -8472,18 +8472,18 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["allure-js-commons", [\
-      ["npm:3.15.0", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/allure-js-commons-npm-3.15.0-eb9133543c-10c0.zip/node_modules/allure-js-commons/",\
+      ["npm:3.16.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/allure-js-commons-npm-3.16.0-710c4588c7-10c0.zip/node_modules/allure-js-commons/",\
         "packageDependencies": [\
-          ["allure-js-commons", "npm:3.15.0"]\
+          ["allure-js-commons", "npm:3.16.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0", {\
-        "packageLocation": "./.yarn/__virtual__/allure-js-commons-virtual-7f799bbc03/7/runner/cache/others/berry/cache/allure-js-commons-npm-3.15.0-eb9133543c-10c0.zip/node_modules/allure-js-commons/",\
+      ["virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0", {\
+        "packageLocation": "./.yarn/__virtual__/allure-js-commons-virtual-66bcbae537/7/runner/cache/others/berry/cache/allure-js-commons-npm-3.16.0-710c4588c7-10c0.zip/node_modules/allure-js-commons/",\
         "packageDependencies": [\
           ["@types/allure-playwright", null],\
-          ["allure-js-commons", "virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0"],\
+          ["allure-js-commons", "virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0"],\
           ["allure-playwright", null],\
           ["md5", "npm:2.3.0"]\
         ],\
@@ -8495,19 +8495,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["allure-mocha", [\
-      ["npm:3.15.0", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/allure-mocha-npm-3.15.0-ef3fe16477-10c0.zip/node_modules/allure-mocha/",\
+      ["npm:3.16.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/allure-mocha-npm-3.16.0-b5a575cef4-10c0.zip/node_modules/allure-mocha/",\
         "packageDependencies": [\
-          ["allure-mocha", "npm:3.15.0"]\
+          ["allure-mocha", "npm:3.16.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0", {\
-        "packageLocation": "./.yarn/__virtual__/allure-mocha-virtual-e17feb8b05/7/runner/cache/others/berry/cache/allure-mocha-npm-3.15.0-ef3fe16477-10c0.zip/node_modules/allure-mocha/",\
+      ["virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0", {\
+        "packageLocation": "./.yarn/__virtual__/allure-mocha-virtual-e1a2be6e23/7/runner/cache/others/berry/cache/allure-mocha-npm-3.16.0-b5a575cef4-10c0.zip/node_modules/allure-mocha/",\
         "packageDependencies": [\
           ["@types/mocha", null],\
-          ["allure-js-commons", "virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0"],\
-          ["allure-mocha", "virtual:d243005c1d78684fd5a304f50b25ab182003d7a09920ad8a450012b0499bd6da4535c2d73a8252b1cb24ba9ffc0529b21646d1328acf650582b162f583e610db#npm:3.15.0"],\
+          ["allure-js-commons", "virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0"],\
+          ["allure-mocha", "virtual:5d3d175add491ce86590bc085000b36f3d64f78be2167a49387aafa45079dbff7a4fc9a61e34e0e6d7e2e7880a46c724fb964a5ecda0ee705bc28036ef060824#npm:3.16.0"],\
           ["mocha", null]\
         ],\
         "packagePeers": [\
@@ -10543,7 +10543,7 @@ const RAW_RUNTIME_STATE =
           ["ajv-errors", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.0.0"],\
           ["ajv-formats", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.0.1"],\
           ["allure", "npm:3.33.0"],\
-          ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.15.0"],\
+          ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.16.0"],\
           ["applicationinsights", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:2.9.8"],\
           ["autobind-decorator", "npm:2.4.0"],\
           ["awilix", "npm:13.0.7"],\
