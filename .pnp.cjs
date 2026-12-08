@@ -64,7 +64,7 @@ const RAW_RUNTIME_STATE =
           ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.16.0"],\
           ["applicationinsights", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:2.9.8"],\
           ["autobind-decorator", "npm:2.4.0"],\
-          ["awilix", "npm:13.0.7"],\
+          ["awilix", "npm:14.0.1"],\
           ["axios", "npm:1.22.0"],\
           ["axios-debug-log", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:1.0.0"],\
           ["babel-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:10.1.1"],\
@@ -8878,10 +8878,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["awilix", [\
-      ["npm:13.0.7", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/awilix-npm-13.0.7-912dc67d1a-10c0.zip/node_modules/awilix/",\
+      ["npm:14.0.1", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/awilix-npm-14.0.1-1a7f09f3da-10c0.zip/node_modules/awilix/",\
         "packageDependencies": [\
-          ["awilix", "npm:13.0.7"],\
+          ["awilix", "npm:14.0.1"],\
           ["fast-glob", "npm:3.3.3"]\
         ],\
         "linkType": "HARD"\
@@ -10546,7 +10546,7 @@ const RAW_RUNTIME_STATE =
           ["allure-codeceptjs", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.16.0"],\
           ["applicationinsights", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:2.9.8"],\
           ["autobind-decorator", "npm:2.4.0"],\
-          ["awilix", "npm:13.0.7"],\
+          ["awilix", "npm:14.0.1"],\
           ["axios", "npm:1.22.0"],\
           ["axios-debug-log", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:1.0.0"],\
           ["babel-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:10.1.1"],\
