@@ -132,7 +132,7 @@ const RAW_RUNTIME_STATE =
           ["tsx", "npm:4.23.15"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
           ["webpack", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:5.113.0"],\
-          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.1"],\
+          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.2"],\
           ["webpack-dev-middleware", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:8.7.2"],\
           ["webpack-node-externals", "npm:3.0.0"]\
         ],\
@@ -10614,7 +10614,7 @@ const RAW_RUNTIME_STATE =
           ["tsx", "npm:4.23.15"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
           ["webpack", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:5.113.0"],\
-          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.1"],\
+          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.2"],\
           ["webpack-dev-middleware", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:8.7.2"],\
           ["webpack-node-externals", "npm:3.0.0"]\
         ],\
@@ -20129,7 +20129,7 @@ const RAW_RUNTIME_STATE =
           ["tapable", "npm:2.3.6"],\
           ["watchpack", "npm:2.6.4"],\
           ["webpack", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:5.113.0"],\
-          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.1"],\
+          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.2"],\
           ["webpack-sources", "npm:3.7.1"]\
         ],\
         "packagePeers": [\
@@ -20140,15 +20140,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["webpack-cli", [\
-      ["npm:7.3.1", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/webpack-cli-npm-7.3.1-dbe80b38e1-10c0.zip/node_modules/webpack-cli/",\
+      ["npm:7.3.2", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/webpack-cli-npm-7.3.2-b8cb27bb08-10c0.zip/node_modules/webpack-cli/",\
         "packageDependencies": [\
-          ["webpack-cli", "npm:7.3.1"]\
+          ["webpack-cli", "npm:7.3.2"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.1", {\
-        "packageLocation": "./.yarn/__virtual__/webpack-cli-virtual-22231b54cf/7/runner/cache/others/berry/cache/webpack-cli-npm-7.3.1-dbe80b38e1-10c0.zip/node_modules/webpack-cli/",\
+      ["virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.2", {\
+        "packageLocation": "./.yarn/__virtual__/webpack-cli-virtual-4b725d8a91/7/runner/cache/others/berry/cache/webpack-cli-npm-7.3.2-b8cb27bb08-10c0.zip/node_modules/webpack-cli/",\
         "packageDependencies": [\
           ["@bomb.sh/tab", null],\
           ["@discoveryjs/json-ext", "npm:1.1.0"],\
@@ -20168,7 +20168,7 @@ const RAW_RUNTIME_STATE =
           ["toml", null],\
           ["webpack", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:5.113.0"],\
           ["webpack-bundle-analyzer", null],\
-          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.1"],\
+          ["webpack-cli", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:7.3.2"],\
           ["webpack-dev-server", null],\
           ["webpack-merge", "npm:6.0.1"]\
         ],\
