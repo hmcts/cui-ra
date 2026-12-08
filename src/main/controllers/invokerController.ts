@@ -3,7 +3,7 @@ import { NextFunction, Request, Response } from 'express';
 import { localServiceMappings } from '../../../config/localServiceMappings';
 import {
   DataManagerDataObject,
-  FlagProcessorInterface,
+  FlagProcessorInterface, Logger,
   ReferenceData,
   ServiceAuth,
   ServiceConfigFlagInterface,
@@ -18,6 +18,7 @@ import { IdamTokenService } from '../services';
 @autobind
 export class InvokerController {
   constructor(
+    private readonly logger: Logger,
     private readonly refdata: ReferenceData,
     private readonly flagProcessor: FlagProcessorInterface,
     private readonly serviceAuth: ServiceAuth,
@@ -27,11 +28,9 @@ export class InvokerController {
   public async get(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
       req.session.history = [];
-      req.session.partyname = 'john doe'
+      req.session.partyname = 'john doe';
       res.render('invoker', {
-        hasIdamToken:
-          typeof req.session.idamToken === 'string' &&
-          req.session.idamToken.length > 0,
+        hasIdamToken: typeof req.session.idamToken === 'string' && req.session.idamToken.length > 0,
       });
     } catch (e) {
       next(e);
@@ -43,79 +42,71 @@ export class InvokerController {
       // constants
       const idamToken = req.session.idamToken;
 
-      if (typeof idamToken !== 'string' || idamToken.length === 0) {
-        res.status(400).render('invoker', {
-          error: 'Generate an IDAM token before starting a journey.',
-          hasIdamToken: false,
-        });
+      if (!idamToken) {
+        this.logger.error('No IDAM token found in session');
         return;
       }
 
+      // need to change host based on environment - local and aat should be aat, demo should be demo etc
       const host = 'https://cui-ra.aat.platform.hmcts.net';
-
-      const ALLOWED_JOURNEYS = new Set(['PRIVATELAW', 'EMPLOYMENT', 'PCS']);
 
       const journey = req.query.journey;
 
-      if (typeof journey !== 'string' || !ALLOWED_JOURNEYS.has(journey)) {
-        res.status(400).render('invoker', {
-          error: 'Invalid journey selected.',
-        });
+      if (typeof journey !== 'string') {
+        this.logger.error('Invalid journey parameter');
         return;
       }
 
       const mapping = localServiceMappings[journey];
       const serviceId = mapping[0];
-      console.log(journey, serviceId);
+      this.logger.info(`Journey: ${journey}. Invoked by HMCTS service with id: ${serviceId}`);
 
       // fetch case flags using service id. only onboarded services will be reachable.
-      if (serviceId == 'ABA5' || serviceId == 'BHA1' || serviceId == 'AAA3') {
-        console.log('Service onboarded. Fetching case flags...');
-        req.session.hmctsserviceid = serviceId;
-        req.session.welsh = false;
 
-        const serviceToken = await this.serviceAuth.getToken();
-        const refdata = await this.refdata.getFlags(serviceToken, idamToken, serviceId, flagResourceType.PARTY, true);
+      this.logger.info('Service onboarded. Fetching case flags...');
+      req.session.hmctsserviceid = serviceId;
+      req.session.welsh = false;
 
-        if (refdata) {
-          console.log('case flags found');
+      const serviceToken = await this.serviceAuth.getToken();
+      const refdata = await this.refdata.getFlags(serviceToken, idamToken, serviceId, flagResourceType.PARTY, true);
 
-          const processedData: DataManagerDataObject[] = this.flagProcessor.processAll(
-            DataTimeUtilities.getDateTime(),
-            refdata,
-            req.session.welsh
-          );
+      if (refdata) {
+        this.logger.info('case flags found');
 
-          req.session.newmanager = new NewFlagsManager();
-          req.session.newmanager.set(processedData);
-          const config = new ServiceConfig(req.session.hmctsserviceid);
-          const flagsToRemove: string[] = config
-            .getFlags()
-            .filter((item: ServiceConfigFlagInterface) => item.remove === true)
-            .map(item => item.flagCode);
-          //newFlagsManager remove items based on flagcodes
-          req.session.newmanager.deleteFlagCodeByDotKeyList(flagsToRemove);
+        const processedData: DataManagerDataObject[] = this.flagProcessor.processAll(
+          DataTimeUtilities.getDateTime(),
+          refdata,
+          req.session.welsh
+        );
 
-          req.session.masterflagcode = 'RA0001';
-          const master: DataManagerDataObject | null = req.session.newmanager.setMaster(req.session.masterflagcode);
-          if (!master) {
-            throw new MasterNotFoundError(`Master flag with code ${req.session.masterflagcode} not found`);
-          }
-          req.session.mastername = master.value.name;
-          req.session.mastername_cy = master.value.name_cy;
+        req.session.newmanager = new NewFlagsManager();
+        req.session.newmanager.set(processedData);
+        const config = new ServiceConfig(req.session.hmctsserviceid);
 
-          req.session.sessioninit = true;
+        const flagsToRemove: string[] = config
+          .getFlags()
+          .filter((item: ServiceConfigFlagInterface) => item.remove === true)
+          .map(item => item.flagCode);
+        //newFlagsManager remove items based on flagcodes
+        req.session.newmanager.deleteFlagCodeByDotKeyList(flagsToRemove);
 
-          this.setSessionData(req, host, req.session.newmanager, serviceId, false);
-
-          return res
-            .status(301)
-            .redirect(UrlRoute.make(Route.JOURNEY_DISPLAY_FLAGS, { id: master.id }, UrlRoute.url(req)));
-        } else {
-          console.log('No case flags found');
+        req.session.masterflagcode = 'RA0001';
+        const master: DataManagerDataObject | null = req.session.newmanager.setMaster(req.session.masterflagcode);
+        if (!master) {
+          throw new MasterNotFoundError(`Master flag with code ${req.session.masterflagcode} not found`);
         }
+        req.session.mastername = master.value.name;
+        req.session.mastername_cy = master.value.name_cy;
+
+        req.session.sessioninit = true;
+
+        this.setSessionData(req, host, req.session.newmanager, serviceId, false);
+
+        return res
+          .status(301)
+          .redirect(UrlRoute.make(Route.JOURNEY_DISPLAY_FLAGS, { id: master.id }, UrlRoute.url(req)));
       } else {
-        console.log('Service not yet onboarded.');
+        console.log('No case flags found');
       }
 
       return res.render('invoker');
