@@ -231,7 +231,7 @@ const RAW_RUNTIME_STATE =
           ["@allurereport/core-api", "npm:3.22.1"],\
           ["@allurereport/plugin-api", "npm:3.22.1"],\
           ["axios", "npm:1.21.0"],\
-          ["glob", "npm:13.0.6"]\
+          ["glob", "npm:13.0.7"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -274,7 +274,7 @@ const RAW_RUNTIME_STATE =
           ["@allurereport/reader-api", "npm:3.22.1"],\
           ["@allurereport/service", "npm:3.22.1"],\
           ["@allurereport/summary", "npm:3.22.1"],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["handlebars", "npm:4.7.10"],\
           ["jiti", "npm:2.7.0"],\
           ["node-stream-zip", "npm:1.16.0"],\
@@ -5047,7 +5047,7 @@ const RAW_RUNTIME_STATE =
           ["chalk", "npm:4.1.2"],\
           ["collect-v8-coverage", "npm:1.0.3"],\
           ["exit-x", "npm:0.2.2"],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["graceful-fs", "npm:4.2.11"],\
           ["istanbul-lib-coverage", "npm:3.2.2"],\
           ["istanbul-lib-instrument", "npm:6.0.3"],\
@@ -5621,7 +5621,7 @@ const RAW_RUNTIME_STATE =
           ["ajv-formats", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.0.1"],\
           ["content-type", "npm:1.0.5"],\
           ["cors", "npm:2.8.6"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["eventsource", "npm:3.0.7"],\
           ["eventsource-parser", "npm:3.1.1"],\
           ["express", "npm:5.3.0"],\
@@ -5749,10 +5749,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@npmcli/fs", [\
-      ["npm:4.0.0", {\
-        "packageLocation": "../../../.yarn/berry/cache/@npmcli-fs-npm-4.0.0-1d9cc8a27b-10c0.zip/node_modules/@npmcli/fs/",\
+      ["npm:5.0.0", {\
+        "packageLocation": "../../../.yarn/berry/cache/@npmcli-fs-npm-5.0.0-9d737ae2f3-10c0.zip/node_modules/@npmcli/fs/",\
         "packageDependencies": [\
-          ["@npmcli/fs", "npm:4.0.0"],\
+          ["@npmcli/fs", "npm:5.0.0"],\
           ["semver", "npm:7.7.3"]\
         ],\
         "linkType": "HARD"\
@@ -8277,7 +8277,7 @@ const RAW_RUNTIME_STATE =
           ["adm-zip", "npm:0.6.1"],\
           ["allure", "npm:3.22.1"],\
           ["clipanion", "virtual:669e17c6e4532a37cb8ba79a778b9270012cc75a42d23321b24c9dda06f2643b2ffb1fa063745100ebed30ad42093d35cda9da396e7c15ed8ed8eaa07ac77b8b#npm:4.0.0-rc.4"],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["lodash.omit", "npm:4.18.0"],\
           ["prompts", "npm:2.4.2"],\
           ["typanion", "npm:3.14.0"],\
@@ -9302,21 +9302,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["cacache", [\
-      ["npm:20.0.1", {\
-        "packageLocation": "../../../.yarn/berry/cache/cacache-npm-20.0.1-9350b3f826-10c0.zip/node_modules/cacache/",\
+      ["npm:20.0.4", {\
+        "packageLocation": "../../../.yarn/berry/cache/cacache-npm-20.0.4-8b821558c9-10c0.zip/node_modules/cacache/",\
         "packageDependencies": [\
-          ["@npmcli/fs", "npm:4.0.0"],\
-          ["cacache", "npm:20.0.1"],\
+          ["@npmcli/fs", "npm:5.0.0"],\
+          ["cacache", "npm:20.0.4"],\
           ["fs-minipass", "npm:3.0.3"],\
-          ["glob", "npm:11.1.0"],\
+          ["glob", "npm:13.0.7"],\
           ["lru-cache", "npm:11.2.2"],\
           ["minipass", "npm:7.1.2"],\
           ["minipass-collect", "npm:2.0.1"],\
           ["minipass-flush", "npm:1.0.5"],\
           ["minipass-pipeline", "npm:1.2.4"],\
           ["p-map", "npm:7.0.4"],\
-          ["ssri", "npm:12.0.0"],\
-          ["unique-filename", "npm:4.0.0"]\
+          ["ssri", "npm:13.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9826,7 +9825,7 @@ const RAW_RUNTIME_STATE =
           ["fn-args", "npm:4.0.0"],\
           ["fs-extra", "npm:11.3.3"],\
           ["fuse.js", "npm:7.5.0"],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["html-minifier-terser", "npm:7.2.0"],\
           ["inquirer", "npm:8.2.7"],\
           ["invisi-data", "npm:1.2.0"],\
@@ -10266,6 +10265,16 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../.yarn/berry/cache/cross-spawn-npm-7.0.6-264bddf921-10c0.zip/node_modules/cross-spawn/",\
         "packageDependencies": [\
           ["cross-spawn", "npm:7.0.6"],\
+          ["path-key", "npm:3.1.1"],\
+          ["shebang-command", "npm:2.0.0"],\
+          ["which", "npm:2.0.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:7.1.2", {\
+        "packageLocation": "../../../.yarn/berry/cache/cross-spawn-npm-7.1.2-245e411f90-10c0.zip/node_modules/cross-spawn/",\
+        "packageDependencies": [\
+          ["cross-spawn", "npm:7.1.2"],\
           ["path-key", "npm:3.1.1"],\
           ["shebang-command", "npm:2.0.0"],\
           ["which", "npm:2.0.2"]\
@@ -11718,7 +11727,7 @@ const RAW_RUNTIME_STATE =
           ["@types/estree", "npm:1.0.8"],\
           ["@types/jiti", null],\
           ["ajv", "npm:6.15.0"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["escape-string-regexp", "npm:4.0.0"],\
           ["eslint", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:10.14.0"],\
@@ -12055,7 +12064,7 @@ const RAW_RUNTIME_STATE =
       ["npm:5.1.1", {\
         "packageLocation": "../../../.yarn/berry/cache/execa-npm-5.1.1-191347acf5-10c0.zip/node_modules/execa/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["execa", "npm:5.1.1"],\
           ["get-stream", "npm:6.0.1"],\
           ["human-signals", "npm:2.1.0"],\
@@ -12541,7 +12550,7 @@ const RAW_RUNTIME_STATE =
       ["npm:3.3.1", {\
         "packageLocation": "../../../.yarn/berry/cache/foreground-child-npm-3.3.1-b7775fda04-10c0.zip/node_modules/foreground-child/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["foreground-child", "npm:3.3.1"],\
           ["signal-exit", "npm:4.1.0"]\
         ],\
@@ -12838,23 +12847,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:11.1.0", {\
-        "packageLocation": "../../../.yarn/berry/cache/glob-npm-11.1.0-9420ed5efe-10c0.zip/node_modules/glob/",\
+      ["npm:13.0.7", {\
+        "packageLocation": "../../../.yarn/berry/cache/glob-npm-13.0.7-4379b6fdfa-10c0.zip/node_modules/glob/",\
         "packageDependencies": [\
-          ["foreground-child", "npm:3.3.1"],\
-          ["glob", "npm:11.1.0"],\
-          ["jackspeak", "npm:4.1.1"],\
-          ["minimatch", "npm:10.2.6"],\
-          ["minipass", "npm:7.1.2"],\
-          ["package-json-from-dist", "npm:1.0.1"],\
-          ["path-scurry", "npm:2.0.1"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:13.0.6", {\
-        "packageLocation": "../../../.yarn/berry/cache/glob-npm-13.0.6-864eb0cece-10c0.zip/node_modules/glob/",\
-        "packageDependencies": [\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["minimatch", "npm:10.2.6"],\
           ["minipass", "npm:7.1.3"],\
           ["path-scurry", "npm:2.0.2"]\
@@ -14200,14 +14196,6 @@ const RAW_RUNTIME_STATE =
           ["jackspeak", "npm:3.4.3"]\
         ],\
         "linkType": "HARD"\
-      }],\
-      ["npm:4.1.1", {\
-        "packageLocation": "../../../.yarn/berry/cache/jackspeak-npm-4.1.1-582e5d1ed7-10c0.zip/node_modules/jackspeak/",\
-        "packageDependencies": [\
-          ["@isaacs/cliui", "npm:8.0.2"],\
-          ["jackspeak", "npm:4.1.1"]\
-        ],\
-        "linkType": "HARD"\
       }]\
     ]],\
     ["jest", [\
@@ -14333,7 +14321,7 @@ const RAW_RUNTIME_STATE =
           ["ci-info", "npm:4.3.1"],\
           ["deepmerge", "npm:4.3.1"],\
           ["esbuild-register", null],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["graceful-fs", "npm:4.2.11"],\
           ["jest-circus", "npm:30.5.2"],\
           ["jest-config", "virtual:ae0b4128a08897b15cd6a3cdfc81bb7ba28154f9d8306782060d2060106f725b63a1e086bf4a5870d2de9904bbf1cbeea15fc3482ae1c436aecb3423476e6a69#npm:30.5.2"],\
@@ -14375,7 +14363,7 @@ const RAW_RUNTIME_STATE =
           ["ci-info", "npm:4.3.1"],\
           ["deepmerge", "npm:4.3.1"],\
           ["esbuild-register", null],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["graceful-fs", "npm:4.2.11"],\
           ["jest-circus", "npm:30.5.2"],\
           ["jest-config", "virtual:dc9a9db4a397f4030a97d13ad06fa4c77c82641ac0c1049d7702480d4ee15c14c3fd94139a4477d7b165ccf13b20c4e788fde8319a7167e0972db72b815488c2#npm:30.5.2"],\
@@ -14733,7 +14721,7 @@ const RAW_RUNTIME_STATE =
           ["cjs-module-lexer", "npm:2.2.1"],\
           ["collect-v8-coverage", "npm:1.0.3"],\
           ["es-module-lexer", "npm:2.1.0"],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["graceful-fs", "npm:4.2.11"],\
           ["jest-haste-map", "npm:30.5.1"],\
           ["jest-message-util", "npm:30.5.1"],\
@@ -15497,7 +15485,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../.yarn/berry/cache/make-fetch-happen-npm-15.0.3-10a832fcad-10c0.zip/node_modules/make-fetch-happen/",\
         "packageDependencies": [\
           ["@npmcli/agent", "npm:4.0.0"],\
-          ["cacache", "npm:20.0.1"],\
+          ["cacache", "npm:20.0.4"],\
           ["http-cache-semantics", "npm:4.3.0"],\
           ["make-fetch-happen", "npm:15.0.3"],\
           ["minipass", "npm:7.1.2"],\
@@ -16042,7 +16030,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:40c88fae4209b8bc76fb372804d8682aa429ff42fa887e8c37f69ec98ed115966a62a4862321d51cbdd1a9cce293f071d0f0e43a1d6f8e60e7750306748a0911#npm:4.4.3"],\
           ["diff", "npm:9.0.0"],\
           ["find-up-simple", "npm:1.0.1"],\
-          ["glob", "npm:13.0.6"],\
+          ["glob", "npm:13.0.7"],\
           ["is-path-inside", "npm:4.0.0"],\
           ["is-unicode-supported", "npm:0.1.0"],\
           ["js-yaml", "npm:5.4.3"],\
@@ -16983,15 +16971,6 @@ const RAW_RUNTIME_STATE =
           ["lru-cache", "npm:10.4.3"],\
           ["minipass", "npm:7.1.2"],\
           ["path-scurry", "npm:1.11.1"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:2.0.1", {\
-        "packageLocation": "../../../.yarn/berry/cache/path-scurry-npm-2.0.1-7744619e5d-10c0.zip/node_modules/path-scurry/",\
-        "packageDependencies": [\
-          ["lru-cache", "npm:11.2.2"],\
-          ["minipass", "npm:7.1.2"],\
-          ["path-scurry", "npm:2.0.1"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -18604,14 +18583,6 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["ssri", [\
-      ["npm:12.0.0", {\
-        "packageLocation": "../../../.yarn/berry/cache/ssri-npm-12.0.0-97c0e53d2e-10c0.zip/node_modules/ssri/",\
-        "packageDependencies": [\
-          ["minipass", "npm:7.1.2"],\
-          ["ssri", "npm:12.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["npm:13.0.0", {\
         "packageLocation": "../../../.yarn/berry/cache/ssri-npm-13.0.0-f5fa93375d-10c0.zip/node_modules/ssri/",\
         "packageDependencies": [\
@@ -20021,26 +19992,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["unique-filename", [\
-      ["npm:4.0.0", {\
-        "packageLocation": "../../../.yarn/berry/cache/unique-filename-npm-4.0.0-bfc100c4e3-10c0.zip/node_modules/unique-filename/",\
-        "packageDependencies": [\
-          ["unique-filename", "npm:4.0.0"],\
-          ["unique-slug", "npm:5.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["unique-slug", [\
-      ["npm:5.0.0", {\
-        "packageLocation": "../../../.yarn/berry/cache/unique-slug-npm-5.0.0-11508c0469-10c0.zip/node_modules/unique-slug/",\
-        "packageDependencies": [\
-          ["imurmurhash", "npm:0.1.4"],\
-          ["unique-slug", "npm:5.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["universalify", [\
       ["npm:2.0.1", {\
         "packageLocation": "../../../.yarn/berry/cache/universalify-npm-2.0.1-040ba5a21e-10c0.zip/node_modules/universalify/",\
@@ -20317,7 +20268,7 @@ const RAW_RUNTIME_STATE =
           ["@types/webpack-bundle-analyzer", null],\
           ["@types/webpack-dev-server", null],\
           ["commander", "npm:14.0.3"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["envinfo", "npm:7.21.0"],\
           ["import-local", "npm:3.2.0"],\
           ["interpret", "npm:3.1.1"],\
