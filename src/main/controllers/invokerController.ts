@@ -1,6 +1,7 @@
 import autobind from 'autobind-decorator';
+import { randomBytes } from 'crypto';
 import { NextFunction, Request, Response } from 'express';
-import { localServiceMappings } from '../../../config/localServiceMappings';
+import { serviceMappings } from '../../../config/serviceMappings';
 import {
   DataManagerDataObject,
   FlagProcessorInterface, Logger,
@@ -29,8 +30,12 @@ export class InvokerController {
     try {
       req.session.history = [];
       req.session.partyname = 'john doe';
+      const hasIdamToken = typeof req.session.idamToken === 'string' && req.session.idamToken.length > 0;
+      if (hasIdamToken && !req.session.idamTokenDisplay) {
+        req.session.idamTokenDisplay = randomBytes(8).toString('hex');
+      }
       res.render('invoker', {
-        hasIdamToken: typeof req.session.idamToken === 'string' && req.session.idamToken.length > 0,
+        idamTokenDisplay: hasIdamToken ? req.session.idamTokenDisplay : '',
       });
     } catch (e) {
       next(e);
@@ -57,11 +62,12 @@ export class InvokerController {
         return;
       }
 
-      const mapping = localServiceMappings[journey];
+      const mapping = serviceMappings[journey];
       const serviceId = mapping[0];
       this.logger.info(`Journey: ${journey}. Invoked by HMCTS service with id: ${serviceId}`);
 
       // fetch case flags using service id. only onboarded services will be reachable.
+      // this uses the same logic as the data controller.
 
       this.logger.info('Service onboarded. Fetching case flags...');
       req.session.hmctsserviceid = serviceId;
@@ -130,6 +136,11 @@ export class InvokerController {
   public async generateIdamToken(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
       req.session.idamToken = await this.idamTokenService.generateIdamToken();
+      req.session.idamTokenDisplay = randomBytes(8).toString('hex');
+
+      if (this.idamTokenService) {
+        this.logger.info('IDAM token generated successfully');
+      }
 
       return res.redirect(Route.INVOKER);
     } catch (e) {

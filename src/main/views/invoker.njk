@@ -18,28 +18,10 @@
         <div class="govuk-grid-column-one-half">
 
 
-          {# IDAM token generation success #}
-            {% if hasIdamToken %}
-              <div
-                class="govuk-notification-banner govuk-notification-banner--success"
-                role="alert"
-                aria-labelledby="idam-token-success-title">
-
-                <div class="govuk-notification-banner__header">
-                  <h2
-                    class="govuk-notification-banner__title"
-                    id="idam-token-success-title">
-                    Success
-                  </h2>
-                </div>
-
-                <div class="govuk-notification-banner__content">
-                  <p class="govuk-notification-banner__heading">
-                    IDAM token generated successfully
-                  </p>
-                </div>
-              </div>
-            {% endif %}
+          <div class="govuk-form-group">
+            <label class="govuk-label" for="idam-token-display">IDAM token</label>
+            <input class="govuk-input" id="idam-token-display" type="text" value="{{ idamTokenDisplay }}" aria-describedby="idam-token-hint" readonly>
+          </div>
 
             <form action="/generate-idam-token" method="post">
               {{ csrfProtection(csrfToken) }}

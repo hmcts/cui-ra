@@ -20,5 +20,6 @@ declare module 'express-session' {
     welsh: boolean;
     correlationId?: string;
     idamToken?: string;
+    idamTokenDisplay?: string;
   }
 }
