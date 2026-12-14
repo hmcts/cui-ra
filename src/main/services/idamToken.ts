@@ -1,8 +1,6 @@
 import axios from 'axios';
 import config from 'config';
 
-
-
 export class IdamTokenService {
   public async generateIdamToken(): Promise<string> {
     const IDAM_URL = `${config.get('services.idam.url')}/o/token`;

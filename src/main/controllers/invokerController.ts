@@ -4,7 +4,8 @@ import { NextFunction, Request, Response } from 'express';
 import { serviceMappings } from '../../../config/serviceMappings';
 import {
   DataManagerDataObject,
-  FlagProcessorInterface, Logger,
+  FlagProcessorInterface,
+  Logger,
   ReferenceData,
   ServiceAuth,
   ServiceConfigFlagInterface,
