@@ -16,7 +16,6 @@ import { DataTimeUtilities, ServiceConfig, UrlRoute } from '../utilities';
 import { MasterNotFoundError } from '../errors';
 import { Route } from '../constants';
 
-
 @autobind
 export class InvokerController {
   constructor(
