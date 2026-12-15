@@ -1,5 +1,5 @@
 import autobind from 'autobind-decorator';
-import { randomBytes } from 'crypto';
+import { randomBytes } from 'node:crypto';
 import { NextFunction, Request, Response } from 'express';
 import { serviceMappings } from '../../../config/serviceMappings';
 import {
@@ -10,12 +10,12 @@ import {
   ServiceAuth,
   ServiceConfigFlagInterface,
 } from '../interfaces';
-import { flagResourceType } from '../services';
+import { flagResourceType, IdamTokenService } from '../services';
 import { ExistingFlagsManager, NewFlagsManager } from '../managers';
 import { DataTimeUtilities, ServiceConfig, UrlRoute } from '../utilities';
 import { MasterNotFoundError } from '../errors';
 import { Route } from '../constants';
-import { IdamTokenService } from '../services';
+
 
 @autobind
 export class InvokerController {
