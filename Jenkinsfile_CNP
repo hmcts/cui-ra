@@ -5,7 +5,6 @@
 def type = "nodejs"
 def product = "cui"
 def component = "ra"
-def branchesToSync = ['demo', 'perftest']
 
 def yarnBuilder = new uk.gov.hmcts.contino.YarnBuilder(this)
 
@@ -73,8 +72,6 @@ withEnv([
                 yarn playwright install
             '''
         }
-
-        syncBranchesWithMaster(branchesToSync)
 
         afterAlways('build') {
             yarnBuilder.yarn('rebuild puppeteer')
