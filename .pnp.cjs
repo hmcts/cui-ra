@@ -108,7 +108,7 @@ const RAW_RUNTIME_STATE =
           ["nunjucks", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.2.4"],\
           ["otplib", "npm:13.6.0"],\
           ["pa11y", "npm:10.0.0"],\
-          ["playwright", "npm:1.65.2"],\
+          ["playwright", "npm:1.66.0"],\
           ["prettier", "npm:3.10.3"],\
           ["puppeteer", "npm:25.19.0"],\
           ["redis", "npm:6.4.0"],\
@@ -10725,7 +10725,7 @@ const RAW_RUNTIME_STATE =
           ["nunjucks", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:3.2.4"],\
           ["otplib", "npm:13.6.0"],\
           ["pa11y", "npm:10.0.0"],\
-          ["playwright", "npm:1.65.2"],\
+          ["playwright", "npm:1.66.0"],\
           ["prettier", "npm:3.10.3"],\
           ["puppeteer", "npm:25.19.0"],\
           ["redis", "npm:6.4.0"],\
@@ -17164,20 +17164,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["playwright", [\
-      ["npm:1.65.2", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/playwright-npm-1.65.2-e62f637ba3-10c0.zip/node_modules/playwright/",\
+      ["npm:1.66.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/playwright-npm-1.66.0-8cbe3ea4d3-10c0.zip/node_modules/playwright/",\
         "packageDependencies": [\
-          ["playwright", "npm:1.65.2"],\
-          ["playwright-core", "npm:1.65.2"]\
+          ["playwright", "npm:1.66.0"],\
+          ["playwright-core", "npm:1.66.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["playwright-core", [\
-      ["npm:1.65.2", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/playwright-core-npm-1.65.2-91f3a24914-10c0.zip/node_modules/playwright-core/",\
+      ["npm:1.66.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/playwright-core-npm-1.66.0-edee113227-10c0.zip/node_modules/playwright-core/",\
         "packageDependencies": [\
-          ["playwright-core", "npm:1.65.2"]\
+          ["playwright-core", "npm:1.66.0"]\
         ],\
         "linkType": "HARD"\
       }]\
