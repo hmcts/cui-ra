@@ -1,0 +1,8 @@
+{
+  "extends": "../../../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node", "jest", "express", "i18n"]
+  },
+  "include": ["../../main/types/**/*.d.ts", "tests/**/*.ts", "mocks/**/*.ts"],
+  "exclude": []
+}

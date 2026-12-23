@@ -16,6 +16,9 @@ export class PropertiesVolume {
     this.setSecret('secrets.cui.s2s-secret', 'services.s2s.secret');
     this.setSecret('secrets.cui.redis-access-key', 'session.redis.key');
     this.setSecret('secrets.cui.session-secret', 'session.secret');
+    this.setSecret('secrets.cui.cui-system-user-username', 'services.cuiSystemUser.username');
+    this.setSecret('secrets.cui.cui-system-user-password', 'services.cuiSystemUser.password');
+    this.setSecret('secrets.cui.idam-client-secret', 'services.idam.clientSecret');
   }
 
   private setSecret(fromPath: string, toPath: string): void {

@@ -29,6 +29,9 @@
     },
     "refdata": {
       "endpoint": "http://rd-commondata-api-aat.service.core-compute-aat.internal"
+    },
+    "idam": {
+      "url": "https://idam-web-public.aat.platform.hmcts.net"
     }
   },
   "radio": {
