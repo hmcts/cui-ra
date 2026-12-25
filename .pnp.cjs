@@ -115,7 +115,7 @@ const RAW_RUNTIME_STATE =
           ["reflect-metadata", "npm:0.2.2"],\
           ["require-directory", "npm:2.1.1"],\
           ["sass", "npm:1.108.2"],\
-          ["sass-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.1.1"],\
+          ["sass-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.2.0"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
           ["striptags", "npm:3.2.0"],\
@@ -10732,7 +10732,7 @@ const RAW_RUNTIME_STATE =
           ["reflect-metadata", "npm:0.2.2"],\
           ["require-directory", "npm:2.1.1"],\
           ["sass", "npm:1.108.2"],\
-          ["sass-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.1.1"],\
+          ["sass-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.2.0"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
           ["striptags", "npm:3.2.0"],\
@@ -18192,15 +18192,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["sass-loader", [\
-      ["npm:17.1.1", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/sass-loader-npm-17.1.1-87da64ba8c-10c0.zip/node_modules/sass-loader/",\
+      ["npm:17.2.0", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/sass-loader-npm-17.2.0-b273dd0631-10c0.zip/node_modules/sass-loader/",\
         "packageDependencies": [\
-          ["sass-loader", "npm:17.1.1"]\
+          ["sass-loader", "npm:17.2.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.1.1", {\
-        "packageLocation": "./.yarn/__virtual__/sass-loader-virtual-bbaba90bd2/7/runner/cache/others/berry/cache/sass-loader-npm-17.1.1-87da64ba8c-10c0.zip/node_modules/sass-loader/",\
+      ["virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.2.0", {\
+        "packageLocation": "./.yarn/__virtual__/sass-loader-virtual-12ef28f9a8/7/runner/cache/others/berry/cache/sass-loader-npm-17.2.0-b273dd0631-10c0.zip/node_modules/sass-loader/",\
         "packageDependencies": [\
           ["@rspack/core", null],\
           ["@types/rspack__core", null],\
@@ -18209,7 +18209,7 @@ const RAW_RUNTIME_STATE =
           ["@types/webpack", null],\
           ["sass", "npm:1.108.2"],\
           ["sass-embedded", null],\
-          ["sass-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.1.1"],\
+          ["sass-loader", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:17.2.0"],\
           ["webpack", "virtual:1730f2fbf87c831202e1f74ff575c0d8f39bda3d9b31fc681067e5bd9ffc1449519266fe2ce8dfa31ec6e768eed28b92acea6fac57456be77fa54bbae7642c8b#npm:5.113.0"]\
         ],\
         "packagePeers": [\
